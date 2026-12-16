@@ -1,0 +1,11 @@
+api key
+.gemini_api_key
+*.key
+.env
+.env.*
+node_modules/
+dist/
+src-tauri/target/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm

@@ -1,0 +1,24 @@
+# Local API key files (never commit)
+api key
+.gemini_api_key
+gemini_api_key.txt
+gemini.key
+*.key
+.env
+.env.*
+
+# Dependencies and build outputs
+node_modules/
+dist/
+src-tauri/target/
+
+# Local SQLite databases and backups
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Internal specification and planning notes
+spec.md
+spec.md.txt
+v2_ideas.md
+followup.md

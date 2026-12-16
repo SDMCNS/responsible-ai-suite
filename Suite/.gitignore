@@ -1,0 +1,28 @@
+# Local API keys (never commit)
+api key
+.gemini_api_key
+gemini_api_key.txt
+gemini.key
+*.key
+.env
+.env.*
+
+# Dependencies & Build
+node_modules/
+dist/
+dist-ssr/
+src-tauri/target/
+
+# Local SQLite databases
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Logs & OS
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
